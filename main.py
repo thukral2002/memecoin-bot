@@ -1,6 +1,7 @@
-print("Memecoin bot is starting...")
-print("Bot is running (placeholder)")
+print("Memecoin bot starting...")
+print("Placeholder running...")
 
-# We will add the real code later
+import time
 while True:
-    pass
+    print("Bot is alive")
+    time.sleep(60)
